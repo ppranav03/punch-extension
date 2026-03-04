@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "version": "1.0",
+    "name": "Punch-Kun Chrome Buddy",
+    "description": "Interact with Punch-kun at the click of a button on your laptop!",
+    "action": {
+        "default_popup": "index.html"
+    },
+    "permissions": ["activeTab", "scripting"],
+    "host_permissions": ["<all_urls>"],
+    "web_accessible_resources": [
+        {
+        "resources": ["assets/*.png"],
+        "matches": ["<all_urls>"]
+        }
+    ],
+    "icons": {
+        "128": "assets/cuddle.png"
+    }
+
+}

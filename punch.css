@@ -1,0 +1,16 @@
+#punch-monkey {
+  position: fixed;
+  left: 10px;
+  bottom: 10px;
+  width: 64px;
+  height: 64px;
+  z-index: 2147483647;
+  pointer-events: none;
+
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  image-rendering: pixelated;
+  transform: translate3d(0, 0, 0);
+  will-change: transform, background-image;
+}

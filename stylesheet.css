@@ -1,0 +1,23 @@
+body{
+    background-color: #ffcf99;
+    font-family: system-ui;
+    padding: 12px; width: 220px;
+}
+
+p{
+    margin: 10px 0 0;
+    font-size: 12px;
+    opacity: 0.75;
+}
+
+button{
+    background-color: #db7f42;
+    border: none;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    border-radius: 50%;
+}
